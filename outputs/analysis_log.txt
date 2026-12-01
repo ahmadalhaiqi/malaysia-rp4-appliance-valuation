@@ -1,0 +1,73 @@
+verification all pass: True
+
+A1 summary
+                                 scenario  min_sen_excl_cliffs  max_sen_excl_cliffs  cliff_max_sen  cliff_min_sen  sen_at_300kwh  sen_at_550kwh  sen_at_770kwh  sen_at_1200kwh
+                    RP4 statutory, AFA 0                 14.2               113.85          857.7           36.0          21.95           34.5          63.65            48.7
+     RP4 statutory, AFA +3.80 (Aug 2026)                 14.2               117.95          861.8           36.0          21.95           34.5          67.75            52.8
+     RP4 statutory, AFA -8.91 (Nov 2025)                 14.2               104.20          848.1         -136.7          21.95           34.5          54.00            39.1
+Relief Sep-Dec 2026 (800 kWh), AFA +3.80                 14.2               116.80          853.8           41.1          21.95           34.5          60.10            52.8
+
+A1 at selected households
+  household_kwh_month  RP4 statutory, AFA 0  RP4 statutory, AFA +3.80 (Aug 2026)  RP4 statutory, AFA -8.91 (Nov 2025)  Relief Sep-Dec 2026 (800 kWh), AFA +3.80
+                 100                 19.45                                19.45                                19.45                                     19.45
+                 200                 19.45                                19.45                                19.45                                     19.45
+                 300                 21.95                                21.95                                21.95                                     21.95
+                 400                 27.90                                27.90                                27.90                                     27.90
+                 500                 32.95                                32.95                                32.95                                     32.95
+                 600                 36.00                                36.00                                36.00                                     36.00
+                 700                 42.65                                46.80                                33.05                                     39.55
+                 770                 63.65                                67.75                                54.00                                     60.10
+                 800                 44.35                                48.45                                34.70                                     41.10
+                 900                 47.60                                51.75                                38.00                                     51.75
+                1000                 48.20                                52.25                                38.55                                     52.30
+                1200                 48.70                                52.80                                39.10                                     52.80
+                1500                 48.70                                52.85                                39.05                                     52.80
+
+A2
+                                               appliance          upgrade  kwh_saved_year  portal_flat_rm  rp4_rm_at_300kwh  ratio_at_300kwh  rp4_rm_at_550kwh  ratio_at_550kwh  rp4_rm_at_770kwh  ratio_at_770kwh  rp4_rm_at_1200kwh  ratio_at_1200kwh
+Air-conditioner 1.5 HP (2026-29 stars, residential use) 2-star to 5-star           182.8           72.11             40.08             0.56             63.24             0.88             81.12             1.12              89.16              1.24
+Air-conditioner 1.5 HP (2026-29 stars, residential use) 3-star to 5-star           105.8           41.74             23.16             0.55             36.72             0.88             47.16             1.13              51.48              1.23
+                           Refrigerator-freezer, medium 2-star to 5-star           209.8           82.77             46.20             0.56             72.48             0.88             93.00             1.12             102.36              1.24
+                           Refrigerator-freezer, medium 3-star to 5-star           113.5           44.78             24.96             0.56             39.48             0.88             50.52             1.13              55.44              1.24
+                                   Ceiling fan, 56-inch 2-star to 5-star           113.8           44.89             24.96             0.56             39.48             0.88             50.52             1.13              55.44              1.23
+                                   Ceiling fan, 56-inch 3-star to 5-star           106.9           42.17             23.52             0.56             36.96             0.88             47.52             1.13              52.08              1.23
+                                    Television, 43-inch 2-star to 5-star           105.2           41.50             23.16             0.56             36.36             0.88             46.68             1.12              51.36              1.24
+                                    Television, 43-inch 3-star to 5-star            40.3           15.90              8.76             0.55             14.16             0.89             18.12             1.14              19.56              1.23
+                      Washing machine, top-loading 8 kg 2-star to 5-star            43.1           17.00              9.36             0.55             15.12             0.89             19.32             1.14              20.88              1.23
+                      Washing machine, top-loading 8 kg 3-star to 5-star            24.8            9.78              5.52             0.56              8.76             0.90             11.16             1.14              12.12              1.24
+                                 Rice cooker, 600-800 W 2-star to 5-star            32.3           12.74              7.08             0.56             11.40             0.89             14.52             1.14              15.84              1.24
+                                 Rice cooker, 600-800 W 3-star to 5-star            19.9            7.85              4.44             0.57              7.08             0.90              9.00             1.15               9.72              1.24
+
+A3
+                                                                            0                     1                          2                          3                          4
+case                                                    New purchase vs 3.43  New purchase vs 3.43  Early replacement of 3.34  Early replacement of 3.34  Early replacement of 3.34
+from_cspf                                                               3.43                  3.43                       3.34                       3.34                       3.34
+to_cspf                                                                  3.7                  6.09                       3.43                        3.7                       6.09
+cost_rm                                                                   88                   640                       1549                       1637                       2189
+kwh_saved_year                                                            31                   359                         18                         49                        377
+u4e_saving_rm                                                          13.07                151.32                       7.59                      20.65                     158.91
+u4e_payback_yr                                                           6.7                   4.2                      204.2                       79.3                       13.8
+RP4 statutory, AFA 0 | saving_rm                                       14.04                205.08                       8.04                      21.84                     212.76
+RP4 statutory, AFA 0 | payback_yr                                        6.3                   3.1                      192.7                       75.0                       10.3
+RP4 statutory, AFA 0 | sen_per_kwh                                      45.3                  57.1                       44.7                       44.6                       56.4
+RP4 statutory, AFA +3.80 (Aug 2026) | saving_rm                        15.36                219.84                       8.88                       24.0                     228.24
+RP4 statutory, AFA +3.80 (Aug 2026) | payback_yr                         5.7                   2.9                      174.4                       68.2                        9.6
+RP4 statutory, AFA +3.80 (Aug 2026) | sen_per_kwh                       49.5                  61.2                       49.3                       49.0                       60.5
+RP4 statutory, AFA -8.91 (Nov 2025) | saving_rm                        11.04                 170.4                       6.24                      17.16                     176.52
+RP4 statutory, AFA -8.91 (Nov 2025) | payback_yr                         8.0                   3.8                      248.2                       95.4                       12.4
+RP4 statutory, AFA -8.91 (Nov 2025) | sen_per_kwh                       35.6                  47.5                       34.7                       35.0                       46.8
+Relief Sep-Dec 2026 (800 kWh), AFA +3.80 | saving_rm                   12.96                192.72                       7.44                      20.28                     199.92
+Relief Sep-Dec 2026 (800 kWh), AFA +3.80 | payback_yr                    6.8                   3.3                      208.2                       80.7                       10.9
+Relief Sep-Dec 2026 (800 kWh), AFA +3.80 | sen_per_kwh                  41.8                  53.7                       41.3                       41.4                       53.0
+breakeven_afa_sen_for_12yr_payback                                    -19.74                   NaN                        NaN                        NaN                      -7.46
+
+A4
+        category  models  median_aec  median_portal_cost  median_ratio_in_300  median_ratio_in_550  median_ratio_in_770  median_ratio_in_1200
+air-conditioner     118     1201.00              473.79                 0.66                 1.16                 1.49                  1.23
+            fan     112      131.00               51.68                 0.56                 0.88                 1.13                  1.24
+ oven/microwave      70      213.50               84.23                 0.56                 0.88                 1.15                  1.23
+   refrigerator      70      350.50              138.27                 0.56                 0.88                 1.44                  1.23
+    rice cooker      56      179.83               70.94                 0.56                 0.88                 1.13                  1.24
+     television      25      138.81               54.76                 0.56                 0.88                 1.13                  1.24
+washing machine      47       44.00               17.36                 0.56                 0.89                 1.13                  1.24
+            all     498      194.95               76.91                 0.56                 0.88                 1.13                  1.23

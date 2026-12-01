@@ -1,0 +1,10 @@
+dataset,measure,value
+August 2026 export,rows,6758
+August 2026 export,distinct models,6158
+November 2026 scrape,rows,11183
+November 2026 scrape,exact duplicate rows,4244
+November 2026 scrape,distinct models,6186
+November 2026 scrape,models listed with conflicting star ratings,93
+November 2026 scrape,distinct models with AEC,498
+November 2026 scrape,distinct models with AEC and cost,498
+Both,non-lamp models present in both snapshots,3363

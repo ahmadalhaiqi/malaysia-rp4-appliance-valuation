@@ -1,0 +1,30 @@
+subtype,star,band,midpoint,models_rated,models_inside_band,share_inside_band,median_inside_band
+refrigerator-freezer,4,10-25,17.5,128,128,1.0,16.0
+refrigerator-freezer,3,-10-10,0.0,43,43,1.0,1.13
+refrigerator-freezer,2,-25--10,-17.5,4,4,1.0,-21.44
+chest freezer,4,15-35,25.0,67,66,0.985,22.19
+chest freezer,3,-20-15,-2.5,45,45,1.0,-0.62
+chest freezer,2,-37--20,-28.5,9,9,1.0,-23.05
+ceiling,4,2.74-3.0,2.87,8,8,1.0,2.86
+ceiling,3,2.66-2.74,2.7,9,0,0.0,
+non-ceiling,4,1.12-1.2,1.1600000000000001,29,28,0.966,1.14
+non-ceiling,3,1.08-1.12,1.1,17,17,1.0,1.11
+non-ceiling,2,1.01-1.08,1.045,18,18,1.0,1.02
+all panel types,4,25-70,47.5,75,75,1.0,42.48
+all panel types,3,-22-25,1.5,295,295,1.0,-8.92
+all panel types,2,-55--22,-38.5,149,149,1.0,-33.05
+top-loading,4,6.0-10.0,8.0,59,59,1.0,7.7
+top-loading,3,10.0-17.0,13.5,55,55,1.0,12.5
+top-loading,2,17.0-22.5,19.75,3,3,1.0,18.7
+front-loading,4,70.0-90.0,80.0,5,5,1.0,81.0
+front-loading,3,90.0-140.0,115.0,7,7,1.0,101.1
+front-loading,2,140.0-220.0,180.0,9,9,1.0,150.0
+microwave,4,58-65,61.5,42,41,0.976,61.0
+microwave,3,53-58,55.5,66,66,1.0,55.42
+microwave,2,45-53,49.0,22,20,0.909,51.5
+"electric oven, built-in",4,82-92,87.0,34,34,1.0,87.55
+"electric oven, built-in",3,92-115,103.5,45,45,1.0,102.2
+"electric oven, built-in",2,115-140,127.5,5,5,1.0,121.1
+"electric oven, portable",4,85-95,90.0,38,38,1.0,89.55
+"electric oven, portable",3,95-110,102.5,22,22,1.0,101.4
+"electric oven, portable",2,110-120,115.0,6,6,1.0,115.9

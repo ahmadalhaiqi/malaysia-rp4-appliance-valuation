@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "malaysia-rp4-appliance-valuation: tariff-aware valuation of appliance efficiency under Malaysia's RP4 domestic tariff"
+authors:
+  - family-names: Al-Haiqi
+    given-names: Ahmed
+    orcid: "https://orcid.org/0000-0001-9181-4699"
+    affiliation: "Universiti Tenaga Nasional"
+repository-code: "https://github.com/ahmadalhaiqi/malaysia-rp4-appliance-valuation"
+license: MIT
+date-released: 2026-12-02
+version: 1.0.0

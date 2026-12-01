@@ -1,0 +1,166 @@
+
+## counts
+             dataset                                     measure  value
+  August 2026 export                                        rows   6758
+  August 2026 export                             distinct models   6158
+November 2026 scrape                                        rows  11183
+November 2026 scrape                        exact duplicate rows   4244
+November 2026 scrape                             distinct models   6186
+November 2026 scrape models listed with conflicting star ratings     93
+November 2026 scrape                    distinct models with AEC    498
+November 2026 scrape           distinct models with AEC and cost    498
+                Both   non-lamp models present in both snapshots   3363
+
+## five_star_centres
+                               class_key  five_star_models  empirical_centre             used
+         air-conditioner / 2025 / <4.5kW               147              6.20 empirical median
+        air-conditioner / 2025 / >=4.5kW                16              5.99 empirical median
+      air-conditioner / 2026-29 / <4.5kW                90              6.38 empirical median
+     air-conditioner / 2026-29 / >=4.5kW                16              5.99 empirical median
+     refrigerator / refrigerator-freezer               201             33.34 empirical median
+            refrigerator / chest freezer                39             46.86 empirical median
+                           fan / ceiling               572              5.10 empirical median
+                       fan / non-ceiling               349              1.53 empirical median
+                              television                 3               NaN threshold (n<10)
+           washing machine / top-loading                80              5.00 empirical median
+         washing machine / front-loading               131             45.00 empirical median
+              oven/microwave / microwave                 3               NaN threshold (n<10)
+oven/microwave / electric oven, built-in                51             74.50 empirical median
+oven/microwave / electric oven, portable                39             77.90 empirical median
+                             rice cooker                 7               NaN threshold (n<10)
+
+## validation_aec
+       category                 subtype  star            our_reference_size  portal_models  portal_median_kwh  portal_p10  portal_p90  our_central_kwh  ratio_ours_to_portal
+   refrigerator    refrigerator-freezer     4 medium (250 L + 80 L freezer)             20              366.5       197.0       415.0            386.3                  1.05
+   refrigerator    refrigerator-freezer     5 medium (250 L + 80 L freezer)             32              349.0       287.6       390.5            340.4                  0.98
+   refrigerator           chest freezer     3                         200 L              4              337.5       321.0       354.0            469.1                  1.39
+   refrigerator           chest freezer     4                         200 L             11              378.0       227.6       453.0            365.9                  0.97
+   refrigerator           chest freezer     5                         200 L              3              204.3       201.7       217.7            311.4                  1.52
+            fan                 ceiling     5           56-inch, 210 m3/min             44              120.5       114.3       164.1            120.2                  1.00
+            fan             non-ceiling     2            16-inch, 60 m3/min              7              107.0        97.4       117.4            167.7                  1.57
+            fan             non-ceiling     3            16-inch, 60 m3/min              2              135.0       133.4       136.6            159.3                  1.18
+            fan             non-ceiling     4            16-inch, 60 m3/min              2              152.0       152.0       152.0            151.0                  0.99
+            fan             non-ceiling     5            16-inch, 60 m3/min             57              136.0       107.0       147.0            114.5                  0.84
+     television         all panel types     2                    43" (16:9)              4              198.0       189.9       244.5            164.8                  0.83
+     television         all panel types     3                    43" (16:9)             17              138.8        82.2       181.1             99.9                  0.72
+     television         all panel types     4                    43" (16:9)              4               71.6        54.5        78.8             68.7                  0.96
+washing machine             top-loading     2                          8 kg              1               51.0        51.0        51.0             57.7                  1.13
+washing machine             top-loading     3                          8 kg             15               44.0        34.6        60.4             39.4                  0.90
+washing machine             top-loading     4                          8 kg              9               29.0        21.2        42.2             23.4                  0.81
+washing machine             top-loading     5                          8 kg             10               18.0        15.0        22.4             14.6                  0.81
+washing machine           front-loading     2                          8 kg              1              534.0       534.0       534.0            525.6                  0.98
+washing machine           front-loading     5                          8 kg             11              150.0       124.0       193.0            131.4                  0.88
+ oven/microwave               microwave     2                        <=32 L              3               21.0        19.4        21.8             26.0                  1.24
+ oven/microwave               microwave     3                        <=32 L             11               21.0        20.0        23.0             22.9                  1.09
+ oven/microwave               microwave     4                        <=32 L             10               21.0        18.9        23.2             20.7                  0.99
+ oven/microwave               microwave     5                        <=32 L              1               19.0        19.0        19.0             19.6                  1.03
+ oven/microwave electric oven, built-in     3                          70 L              4              365.0       338.0       394.8            331.9                  0.91
+ oven/microwave electric oven, built-in     4                          70 L              8              308.5       281.4       340.3            279.0                  0.90
+ oven/microwave electric oven, built-in     5                          70 L              8              270.0       211.0       291.0            238.9                  0.88
+ oven/microwave electric oven, portable     2                          30 L              2              267.5       230.3       304.7            303.0                  1.13
+ oven/microwave electric oven, portable     3                          30 L              4              285.5       239.8       352.9            270.1                  0.95
+ oven/microwave electric oven, portable     4                          30 L             11              244.0       204.0       312.0            237.1                  0.97
+ oven/microwave electric oven, portable     5                          30 L              8              175.0        73.8       362.8            205.3                  1.17
+    rice cooker            conventional     2               600-800 W class              4              195.0       183.8       204.1            198.1                  1.02
+    rice cooker            conventional     3               600-800 W class             12              179.8       156.9       191.9            185.7                  1.03
+    rice cooker            conventional     4               600-800 W class              7              181.0       166.4       206.0            172.6                  0.95
+
+## validation_midpoints
+                subtype  star        band  midpoint  models_rated  models_inside_band  share_inside_band  median_inside_band
+   refrigerator-freezer     4       10-25    17.500           128                 128              1.000               16.00
+   refrigerator-freezer     3      -10-10     0.000            43                  43              1.000                1.13
+   refrigerator-freezer     2     -25--10   -17.500             4                   4              1.000              -21.44
+          chest freezer     4       15-35    25.000            67                  66              0.985               22.19
+          chest freezer     3      -20-15    -2.500            45                  45              1.000               -0.62
+          chest freezer     2     -37--20   -28.500             9                   9              1.000              -23.05
+                ceiling     4    2.74-3.0     2.870             8                   8              1.000                2.86
+                ceiling     3   2.66-2.74     2.700             9                   0              0.000                 NaN
+            non-ceiling     4    1.12-1.2     1.160            29                  28              0.966                1.14
+            non-ceiling     3   1.08-1.12     1.100            17                  17              1.000                1.11
+            non-ceiling     2   1.01-1.08     1.045            18                  18              1.000                1.02
+        all panel types     4       25-70    47.500            75                  75              1.000               42.48
+        all panel types     3      -22-25     1.500           295                 295              1.000               -8.92
+        all panel types     2     -55--22   -38.500           149                 149              1.000              -33.05
+            top-loading     4    6.0-10.0     8.000            59                  59              1.000                7.70
+            top-loading     3   10.0-17.0    13.500            55                  55              1.000               12.50
+            top-loading     2   17.0-22.5    19.750             3                   3              1.000               18.70
+          front-loading     4   70.0-90.0    80.000             5                   5              1.000               81.00
+          front-loading     3  90.0-140.0   115.000             7                   7              1.000              101.10
+          front-loading     2 140.0-220.0   180.000             9                   9              1.000              150.00
+              microwave     4       58-65    61.500            42                  41              0.976               61.00
+              microwave     3       53-58    55.500            66                  66              1.000               55.42
+              microwave     2       45-53    49.000            22                  20              0.909               51.50
+electric oven, built-in     4       82-92    87.000            34                  34              1.000               87.55
+electric oven, built-in     3      92-115   103.500            45                  45              1.000              102.20
+electric oven, built-in     2     115-140   127.500             5                   5              1.000              121.10
+electric oven, portable     4       85-95    90.000            38                  38              1.000               89.55
+electric oven, portable     3      95-110   102.500            22                  22              1.000              101.40
+electric oven, portable     2     110-120   115.000             6                   6              1.000              115.90
+
+## validation_ac_label
+         size_cluster  portal_models  portal_median_AECxCSPF  our_label_constant  ratio_ours_to_portal
+ 1.0 HP (9,000 BTU/h)             32                  4763.1              4482.8                   0.9
+1.5 HP (12,000 BTU/h)             31                  6172.8              5977.1                   1.0
+2.0 HP (18,000 BTU/h)             29                  9281.6              8965.6                   1.0
+2.5 HP (24,000 BTU/h)             25                 11349.3             11954.1                   1.0
+
+## ac_schedule_consistency
+consistent_with  models  share
+   2026-29 only     176  0.364
+      2025 only     147  0.304
+ both schedules     111  0.229
+        neither      50  0.103
+
+## snapshot_comparison
+       category  aug_models  nov_models  in_both  aug_only  nov_only
+air-conditioner         637         485      402       235        83
+            fan        1046        1009      920       126        89
+           lamp        2222        2501     1904       318       597
+ oven/microwave         382         377      338        44        39
+   refrigerator         552         537      496        56        41
+    rice cooker         406         405      371        35        34
+     television         555         523      507        48        16
+washing machine         358         349      329        29        20
+
+## star_changes_aug_to_nov
+       category  changed  down  up
+air-conditioner       55    55   0
+            fan        1     0   1
+ oven/microwave        3     3   0
+   refrigerator        3     0   3
+    rice cooker        5     3   2
+     television        1     0   1
+washing machine        1     0   1
+
+## portal_flat_rate
+ models_with_AEC_and_cost  min_sen_per_kwh  max_sen_per_kwh
+                      498            39.45            39.45
+
+## portal_aec_coverage
+       category  models  models_with_AEC  share_with_AEC
+air-conditioner     485              118           0.243
+            fan    1009              112           0.111
+ oven/microwave     377               70           0.186
+   refrigerator     537               70           0.130
+    rice cooker     405               56           0.138
+     television     523               25           0.048
+washing machine     349               47           0.135
+
+## assumptions
+       category                         item                                                                                         value                         status
+            All                Deduplication            category + BRAND + MODEL (upper case, whitespace removed); Nov keeps latest expiry                       Our rule
+            All      Star -> efficiency band                                                                                ST star tables                       Official
+            All                Central value band midpoint; 5-star = median of certified 5-star models (Nov 2026) if n>=10, else threshold            Our rule, validated
+Air-conditioner Residential constant, 1.5 HP                                                  2689.7 (kWh/yr x CSPF), mean of 4 U4E points        Derived (U4E/IIEC 2024)
+Air-conditioner                  Label basis                                                                    residential x 12/5.4 h/day Derived; checked vs portal AEC
+Air-conditioner                  Other sizes                                                            scaled by BTU/h relative to 12,000                 Our assumption
+Air-conditioner           5-star centre pool                                       portal units with no stated capacity counted as <4.5 kW                 Our assumption
+   Refrigerator                Typical sizes    small (150 L + 50 L freezer); medium (250 L + 80 L freezer); large (370 L + 130 L freezer)                 Our assumption
+  Chest freezer                Typical sizes                                                                           100 L; 200 L; 300 L                 Our assumption
+            Fan                      Airflow                                 ceiling 210 m3/min (56-inch); non-ceiling 60 m3/min (16-inch)                 Our assumption
+     Television                        Sizes                                                                            32", 43", 55", 65"                 Our assumption
+Washing machine                         Load                                                                                          8 kg                 Our assumption
+      Microwave        Useful energy per use                                                                        1 kg water raised 10 K                 Our assumption
+  Electric oven                       Cavity                                                                  built-in 70 L; portable 30 L                 Our assumption
+    Rice cooker       Useful energy per cook                                            202.2 Wh (median of 23 certified 600-800 W models)          Calibrated (Nov 2026)
+           Lamp                        Usage                                                    per model W per 1,000 lm; no hours assumed                       Our rule
